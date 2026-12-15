@@ -1,0 +1,11 @@
+# Screenshot upload folder
+
+Save your own screenshots in this folder using these exact suggested filenames:
+
+1. `Problem1_Initial_Grid.png` — Problem 1 launched, all 400 points gray.
+2. `Problem1_Circle_Rasterization.png` — Problem 1 after drawing a circle; show highlighted points and inner/outer bounds.
+3. `Problem2_Initial_Grid.png` — Problem 2 launched, all 400 points gray.
+4. `Problem2_Selected_Points.png` — Problem 2 with several blue selected points before pressing G.
+5. `Problem2_Best_Fit_Circle.png` — Problem 2 after pressing G and showing the fitted circle.
+
+Use Windows Snipping Tool (`Win + Shift + S`) and save PNG files here. Do not use reference images from the internet; use screenshots of your own running programs.
